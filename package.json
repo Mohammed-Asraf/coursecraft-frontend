@@ -1,0 +1,12 @@
+{
+  "name": "coursecraft-frontend",
+  "version": "1.0.0",
+  "description": "CourseCraft AI Frontend - Professional Instructional Design Platform",
+  "scripts": {
+    "start": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": ["coursecraft", "ai", "instructional-design"],
+  "author": "CourseCraft AI",
+  "license": "MIT"
+}
